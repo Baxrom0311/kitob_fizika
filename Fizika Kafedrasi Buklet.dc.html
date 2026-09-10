@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="stylesheet" href="styles.css">
+<script src="ds-bundle.js"></script>
+<style>
+  body { margin: 0; background: #dcd9d6; }
+  a { color: var(--color-accent-700); text-decoration: none; }
+  a:hover { color: var(--color-accent-600); }
+  [data-treat="toza"] figure.halftone { filter: none; }
+  [data-treat="toza"] figure.halftone::after { display: none; }
+  [data-ph="no"] .ph { display: none !important; }
+</style>
+</helmet>
+
+<section style="padding:56px 56px 96px; font-family:var(--font-body); color:var(--color-text)" data-treat="{{ treat }}" data-ph="{{ showPh }}">
+  <div style="display:flex; align-items:baseline; gap:16px; margin-bottom:8px">
+    <h2 style="margin:0; font-size:26px; letter-spacing:0.01em">Fizika kafedrasi — axborot bukleti</h2>
+    <span style="font-size:14px; font-style:italic; color:var(--color-neutral-700)">3 namuna · A4 gorizontal · ikki tomonlama yoyma</span>
+  </div>
+  <p style="margin:0 0 40px; font-size:14px; color:var(--color-neutral-700); max-width:70ch; text-wrap:pretty">Har bir namunada 2 varaq: 1-tomon (tashqi) va 2-tomon (ichki). Kul rang chiziqli maydonlar — qo'shimcha suratlar uchun joy; ularga laboratoriya va to'garak suratlarini joylashtirish mumkin. Namunalarga <a href="#1a">1a</a>, <a href="#1b">1b</a>, <a href="#1c">1c</a> deb murojaat qiling.</p>
+
+  <div style="display:flex; flex-wrap:wrap; gap:72px; align-items:flex-start">
+
+    <!-- ============ 1a ============ -->
+    <div id="1a" style="display:flex; flex-direction:column; gap:24px">
+      <div style="display:flex; align-items:baseline; gap:12px">
+        <span style="font-family:var(--font-heading); font-weight:600; font-size:15px; background:var(--color-text); color:var(--color-bg); padding:2px 9px">1a</span>
+        <span style="font-family:var(--font-heading); font-weight:600; font-size:17px">Broadsheet birinchi sahifa</span>
+        <span style="font-size:13px; font-style:italic; color:var(--color-neutral-700)">gazeta boshligi, 3 va 4 ustunli</span>
+      </div>
+
+      <!-- 1a / tomon 1 -->
+      <div style="position:relative; width:1123px; height:794px; background:var(--color-bg); box-shadow:var(--shadow-lg); overflow:hidden; padding:44px 52px; box-sizing:border-box; display:flex; flex-direction:column">
+        <div style="display:flex; align-items:center; gap:18px; padding-bottom:10px">
+          <img src="assets/logo.png" alt="Urganch davlat universiteti" style="width:52px; height:auto; display:block">
+          <div style="flex:1">
+            <div style="font-size:10.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-neutral-700)">O'zbekiston Respublikasi Oliy ta'lim, fan va innovatsiyalar vazirligi</div>
+            <div style="font-size:14px; letter-spacing:0.05em; text-transform:uppercase; font-family:var(--font-heading); font-weight:600">Abu Rayhon Beruniy nomidagi Urganch davlat universiteti</div>
+          </div>
+          <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-700)">Urganch — 2026</div>
+        </div>
+        <div style="height:5px; background:var(--color-text)"></div>
+        <div style="display:flex; justify-content:space-between; align-items:baseline; padding:7px 0; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-neutral-800)">
+          <span>Fizika-matematika fakulteti</span>
+          <span>1935-yildan buyon</span>
+          <span style="color:var(--color-accent-700)">Axborot bukleti</span>
+        </div>
+        <div style="height:1px; background:var(--color-text)"></div>
+
+        <h1 style="margin:16px 0 6px; font-size:78px; line-height:0.92; letter-spacing:-0.02em">Fizika<br>kafedrasi</h1>
+        <p style="margin:0 0 18px; font-size:17px; line-height:1.4; font-style:italic; color:var(--color-neutral-800); max-width:66ch">Zamonaviy fizikaning fundamental va amaliy yo'nalishlari bo'yicha yuqori malakali kadrlar tayyorlaydigan yetakchi ta'lim va ilmiy-tadqiqot bo'linmasi.</p>
+
+        <div style="display:grid; grid-template-columns:1.15fr 0.95fr 1.1fr; gap:34px; flex:1; min-height:0">
+          <div>
+            <h3 style="margin:0 0 8px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Kafedra haqida</h3>
+            <p style="margin:0 0 10px; font-size:12.5px; line-height:1.4; text-align:justify">Kafedra 1935–1936-o'quv yilida Xorazm davlat o'qituvchilar instituti fizika-matematika fakulteti tarkibida faoliyat boshlagan. 1936-yilda Leningraddan taklif qilingan f.-m.f.n., dots. I.I.Burov fizika-matematika kafedrasini hamda zamonaviy talabga javob bera oladigan fizika laboratoriyasini tashkil qilgan.</p>
+            <p style="margin:0 0 10px; font-size:12.5px; line-height:1.4; text-align:justify">Urushdan keyingi yillarda kafedraning moddiy-texnik va o'quv-uslubiy bazasini mustahkamlashda B.D.Yanishev, F.K.Sadretdinova, O'zR FA akademigi M.S.Saidov, K.Ruzimov, S.Bobojonov, R.Umarova, M.Ibadullayev va I.Ko'chqarovning xizmatlari katta bo'ldi.</p>
+            <p style="margin:0; font-size:12.5px; line-height:1.4; text-align:justify">Kafedra o'z faoliyatida ilg'or pedagogik texnologiyalar, zamonaviy laboratoriya jihozlari va xalqaro ta'lim standartlarini muvaffaqiyatli qo'llab kelmoqda.</p>
+          </div>
+          <div>
+            <h3 style="margin:0 0 8px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Kafedra mudirlari</h3>
+            <div style="font-size:11.5px; line-height:1.35; display:flex; flex-direction:column; gap:1px">
+              <div><span style="color:var(--color-neutral-700)">1935–1944</span> I.I.Burov</div>
+              <div><span style="color:var(--color-neutral-700)">1944–1945</span> Y.Shtraus</div>
+              <div><span style="color:var(--color-neutral-700)">1945–1946</span> X.Siddiqov</div>
+              <div><span style="color:var(--color-neutral-700)">1946–1951</span> F.Sadriddinova</div>
+              <div><span style="color:var(--color-neutral-700)">1951–1955</span> Yakovlev, M.Saidov</div>
+              <div><span style="color:var(--color-neutral-700)">1955–1966</span> S.Bobojonov</div>
+              <div><span style="color:var(--color-neutral-700)">1966–1968</span> prof. G.Aripov</div>
+              <div><span style="color:var(--color-neutral-700)">1985–1990</span> E.Qo'shjonov</div>
+              <div><span style="color:var(--color-neutral-700)">1991–1996</span> prof. G.Aripov</div>
+              <div><span style="color:var(--color-neutral-700)">1997–2010</span> dots. O.Atamuratov</div>
+              <div><span style="color:var(--color-neutral-700)">2010–2011</span> f.-m.f.d. U.Qutliyev</div>
+              <div><span style="color:var(--color-neutral-700)">2011–2016</span> dots. U.Aminov</div>
+              <div><span style="color:var(--color-neutral-700)">2016–2017</span> dots. O.Atamuratov</div>
+              <div><span style="color:var(--color-neutral-700)">2017–2026</span> f.-m.f.d. U.Qutliyev</div>
+              <div style="font-family:var(--font-heading); font-weight:600"><span style="color:var(--color-accent-2-700)">2026-y. avgustdan</span> H.Matyaqubov</div>
+            </div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:12px">
+            <figure class="halftone" style="margin:0; height:198px">
+              <img src="assets/photo-kollektiv.jpg" alt="Fizika-matematika fakulteti professor-o'qituvchilari" style="width:100%; height:100%; object-fit:cover; display:block">
+            </figure>
+            <div style="font-size:11px; font-style:italic; color:var(--color-neutral-700)">Fizika-matematika fakulteti professor-o'qituvchilari, Urganch davlat universiteti</div>
+            <div style="display:flex; gap:22px; margin-top:auto">
+              <div>
+                <div style="font-family:var(--font-heading); font-weight:600; font-size:28px; line-height:1; color:var(--color-accent-700)">3</div>
+                <div style="font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-neutral-700)">ilmiy<br>yo'nalish</div>
+              </div>
+              <div>
+                <div style="font-family:var(--font-heading); font-weight:600; font-size:28px; line-height:1; color:var(--color-accent-700)">4</div>
+                <div style="font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-neutral-700)">ilmiy<br>maktab</div>
+              </div>
+              <div>
+                <div style="font-family:var(--font-heading); font-weight:600; font-size:28px; line-height:1; color:var(--color-accent-700)">16</div>
+                <div style="font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-neutral-700)">xorijiy<br>hamkor</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:10.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--color-neutral-600); padding-top:12px">
+          <span>1-tomon</span><span>www.urdu.uz/physics</span>
+        </div>
+      </div>
+
+      <!-- 1a / tomon 2 -->
+      <div style="position:relative; width:1123px; height:794px; background:var(--color-bg); box-shadow:var(--shadow-lg); overflow:hidden; padding:44px 52px; box-sizing:border-box; display:flex; flex-direction:column">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-neutral-800); padding-bottom:8px">
+          <span>Fizika kafedrasi · Axborot bukleti</span>
+          <span style="color:var(--color-accent-700)">Ilm-fan · Ta'lim · Innovatsiya</span>
+        </div>
+        <div style="height:1px; background:var(--color-text); margin-bottom:26px"></div>
+
+        <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:30px; flex:1; min-height:0">
+          <div>
+            <h3 style="margin:0 0 10px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Ilmiy yo'nalishlar</h3>
+            <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:18px">
+              <div>
+                <div style="font-size:12px; letter-spacing:0.06em; color:var(--color-accent-2-700)">01.04.04</div>
+                <div style="font-family:var(--font-heading); font-weight:600; font-size:15px">Fizikaviy elektronika</div>
+              </div>
+              <div>
+                <div style="font-size:12px; letter-spacing:0.06em; color:var(--color-accent-2-700)">01.04.10</div>
+                <div style="font-family:var(--font-heading); font-weight:600; font-size:15px">Yarimo'tkazgichlar fizikasi</div>
+              </div>
+              <div>
+                <div style="font-size:12px; letter-spacing:0.06em; color:var(--color-accent-2-700)">05.05.06</div>
+                <div style="font-family:var(--font-heading); font-weight:600; font-size:15px">Qayta tiklanadigan energiya turlari asosidagi energiya qurilmalari</div>
+              </div>
+            </div>
+            <h3 style="margin:0 0 10px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Ilmiy maktablar va tadqiqotlar</h3>
+            <ul style="margin:0; padding-left:15px; font-size:12.5px; line-height:1.42">
+              <li>Yarimo'tkazgichlar va dielektriklar fizikasi</li>
+              <li>Fizikaviy ekologiya</li>
+              <li>Fizika va astronomiya tarixi</li>
+              <li>Qayta tiklanuvchan energiya manbalaridan Xorazm hududida foydalanish imkoniyatlarini o'rganish</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 style="margin:0 0 10px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Ta'lim dasturlari</h3>
+            <div style="font-size:11.8px; line-height:1.34">
+              <div style="font-family:var(--font-heading); font-weight:600; font-size:13.5px; margin-bottom:3px">Bakalavriat</div>
+              <div style="margin-bottom:3px">5140200 (60530900) — Fizika</div>
+              <div style="margin-bottom:3px">60711000 — Muqobil energiya manbalari (Quyosh energetikasi)</div>
+              <div style="margin-bottom:10px">60712100 — Qayta tiklanuvchi energiya manbalari</div>
+              <div style="font-family:var(--font-heading); font-weight:600; font-size:14px; margin-bottom:4px">Magistratura</div>
+              <div style="margin-bottom:3px">70530501 — Fizika (yo'nalishlar bo'yicha)</div>
+              <div style="margin-bottom:3px">70710413 — Qayta tiklanuvchan energiya manbalari</div>
+              <div style="margin-bottom:3px">70530504 — Yarimo'tkazgichlar fizikasi</div>
+              <div style="margin-bottom:10px">70530507 — Tibbiyot fizikasi</div>
+              <div style="font-family:var(--font-heading); font-weight:600; font-size:14px; margin-bottom:4px">Doktorantura (PhD va DSc)</div>
+              <div style="margin-bottom:3px">01.04.04 — Fizikaviy elektronika</div>
+              <div style="margin-bottom:3px">01.04.10 — Yarimo'tkazgichlar fizikasi</div>
+              <div>05.05.06 — Qayta tiklanadigan energiya turlari asosidagi energiya qurilmalari</div>
+            </div>
+          </div>
+
+          <div>
+            <h3 style="margin:0 0 10px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Moddiy-texnik baza</h3>
+            <p style="margin:0 0 9px; font-size:12.5px; line-height:1.42"><span style="font-family:var(--font-heading); font-weight:600">Umumiy fizika laboratoriyalari:</span> mexanika, molekulyar fizika, elektr va magnetizm, radioelektronika, atom fizikasi, atom yadrosi va elementar zarralar fizikasi, muqobil energiya manbalari, optika bo'limlari.</p>
+            <p style="margin:0 0 9px; font-size:12.5px; line-height:1.42"><span style="font-family:var(--font-heading); font-weight:600">Nazariy va amaliy fizika kompyuter sinfi:</span> simulyatsiya va matematik modellashtirish dasturlari bilan ta'minlangan.</p>
+            <p style="margin:0 0 14px; font-size:12.5px; line-height:1.42"><span style="font-family:var(--font-heading); font-weight:600">Ilmiy-tadqiqot laboratoriyasi:</span> zamonaviy o'lchov vositalari, spektral asboblar va nanostruktura tahlili qurilmalari.</p>
+            <div class="ph" style="height:126px; background:repeating-linear-gradient(45deg, var(--color-neutral-200) 0 6px, var(--color-neutral-100) 6px 12px); display:flex; align-items:flex-end; padding:10px; box-sizing:border-box">
+              <span style="font-family:ui-monospace, monospace; font-size:10.5px; color:var(--color-neutral-700)">laboratoriya surati</span>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column">
+            <h3 style="margin:0 0 10px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Ilmiy to'garaklar</h3>
+            <div style="font-size:12.5px; line-height:1.42; margin-bottom:10px">
+              <div style="font-family:var(--font-heading); font-weight:600">"Fizik innovator"</div>
+              <div style="margin-bottom:6px">Ilmiy loyihalar ishlab chiqish, tajribalar o'tkazish, konferensiya va tanlovlarda ishtirok etish.</div>
+              <div style="font-family:var(--font-heading); font-weight:600">"Astronomiya"</div>
+              <div>Osmon jismlarini kuzatish, astronomik hodisalarni o'rganish, amaliy mashg'ulotlar.</div>
+            </div>
+            <figure class="halftone" style="margin:0 0 8px; height:140px">
+              <img src="assets/photo-astronomiya.jpg" alt="Astronomiya to'garagi mashg'uloti" style="width:100%; height:100%; object-fit:cover; display:block">
+            </figure>
+            <h3 style="margin:6px 0 8px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Talabalar uchun imkoniyatlar</h3>
+            <div style="font-size:12px; line-height:1.38">Respublika va xalqaro miqyosdagi stipendiyalar, ilmiy grantlar; yetakchi ilmiy-tadqiqot institutlari va ishlab chiqarish korxonalarida amaliyot; Erasmus+ almashinuv dasturlari; xorijiy professorlar bilan ochiq ma'ruzalar.</div>
+          </div>
+        </div>
+
+        <div style="height:1px; background:var(--color-divider); margin:20px 0 16px"></div>
+        <div style="display:grid; grid-template-columns:2.2fr 1fr; gap:34px">
+          <div>
+            <h3 style="margin:0 0 6px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Xalqaro aloqalar va hamkorlik</h3>
+            <p style="margin:0; font-size:12.5px; line-height:1.45">O'zbekiston Fanlar Akademiyasining Fizika-texnika, Lazer va ion plazmasi, Yadro fizikasi institutlari; O'zbekiston Milliy universiteti; Germaniya Braunscheig Texnika universiteti, Norvegiya energiya texnologiya institutlari, Ispaniya Santyago de Kampostella, AQSh Pensilvaniya davlat, Avstriya Vena texnologiya, Angliya Kembridj, Belgiya Libre, Rossiya Moskva davlat, Fransiya Strasburg, Shvetsiya Qirollik Texnologiya instituti, Hindiston VIT, Xitoy Sichuan, Daniya Texnika va Hindiston Madras universitetlari.</p>
+          </div>
+          <div style="font-size:12.5px; line-height:1.5">
+            <h3 style="margin:0 0 6px; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700)">Bog'lanish</h3>
+            <div>UrDU 5-bino (smart), 112-xona</div>
+            <div>+998 (62) 224-67-00</div>
+            <div>urdu.uz · www.urdu.uz/physics</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 1b ============ -->
+    <div id="1b" style="display:flex; flex-direction:column; gap:24px">
+      <div style="display:flex; align-items:baseline; gap:12px">
+        <span style="font-family:var(--font-heading); font-weight:600; font-size:15px; background:var(--color-text); color:var(--color-bg); padding:2px 9px">1b</span>
+        <span style="font-family:var(--font-heading); font-weight:600; font-size:17px">Foto yoyma</span>
+        <span style="font-size:13px; font-style:italic; color:var(--color-neutral-700)">to'la kesim surat, keng oq maydon</span>
+      </div>
+
+      <!-- 1b / tomon 1 -->
+      <div style="position:relative; width:1123px; height:794px; background:var(--color-bg); box-shadow:var(--shadow-lg); overflow:hidden; display:grid; grid-template-columns:480px 1fr">
+        <figure class="halftone" style="margin:0; height:100%">
+          <img src="assets/photo-kollektiv.jpg" alt="Fizika kafedrasi jamoasi" style="width:100%; height:100%; object-fit:cover; display:block">
+        </figure>
+        <div style="padding:56px 56px 40px; display:flex; flex-direction:column; box-sizing:border-box">
+          <div style="display:flex; align-items:center; gap:14px; margin-bottom:auto">
+            <img src="assets/logo.png" alt="Urganch davlat universiteti" style="width:46px; height:auto; display:block">
+            <div style="font-size:10.5px; letter-spacing:0.13em; text-transform:uppercase; color:var(--color-neutral-700); line-height:1.5">Abu Rayhon Beruniy nomidagi<br>Urganch davlat universiteti</div>
+          </div>
+          <div style="height:4px; background:var(--color-text); width:120px; margin:0 0 18px"></div>
+          <h1 style="margin:0 0 4px; font-size:82px; line-height:0.92; letter-spacing:-0.02em">Fizika<br>kafedrasi</h1>
+          <div style="font-size:15px; letter-spacing:0.15em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:22px">Fan · Ilm · Innovatsiya</div>
+          <p style="margin:0 0 30px; font-size:16px; line-height:1.55; font-style:italic; max-width:46ch">Fizika kafedrasi zamonaviy fizikaning fundamental va amaliy yo'nalishlari bo'yicha yuqori malakali, raqobatbardosh mutaxassislar tayyorlaydi; ilm-fan va talabalar uchun keng imkoniyatlar yaratadi.</p>
+          <div style="display:flex; gap:36px; margin-bottom:auto">
+            <div>
+              <div style="font-size:11.5px; letter-spacing:0.06em; color:var(--color-accent-2-700)">01.04.04</div>
+              <div style="font-family:var(--font-heading); font-weight:600; font-size:15px">Fizikaviy<br>elektronika</div>
+            </div>
+            <div>
+              <div style="font-size:11.5px; letter-spacing:0.06em; color:var(--color-accent-2-700)">01.04.10</div>
+              <div style="font-family:var(--font-heading); font-weight:600; font-size:15px">Yarimo'tkazgichlar<br>fizikasi</div>
+            </div>
+            <div>
+              <div style="font-size:11.5px; letter-spacing:0.06em; color:var(--color-accent-2-700)">05.05.06</div>
+              <div style="font-family:var(--font-heading); font-weight:600; font-size:15px">Qayta tiklanadigan<br>energiya qurilmalari</div>
+            </div>
+          </div>
+          <div style="height:1px; background:var(--color-divider); margin-bottom:12px"></div>
+          <div style="display:flex; justify-content:space-between; font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--color-neutral-700)">
+            <span>Axborot bukleti</span><span>Urganch — 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1b / tomon 2 -->
+      <div style="position:relative; width:1123px; height:794px; background:var(--color-bg); box-shadow:var(--shadow-lg); overflow:hidden; padding:52px 56px 40px; box-sizing:border-box; display:flex; flex-direction:column">
+        <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:46px; flex:1; min-height:0">
+          <div>
+            <div style="font-family:var(--font-heading); font-weight:600; font-size:13px; letter-spacing:0.16em; color:var(--color-accent-2-700); margin-bottom:6px">01</div>
+            <h3 style="margin:0 0 9px; font-size:21px; line-height:1.1">Kafedra haqida</h3>
+            <p style="margin:0 0 10px; font-size:13px; line-height:1.45">Kafedra 1935–1936-o'quv yilida Xorazm davlat o'qituvchilar instituti fizika-matematika fakulteti tarkibida faoliyat boshlagan. 1936-yilda dots. I.I.Burov fizika-matematika kafedrasi va zamonaviy fizika laboratoriyasini tashkil qilgan.</p>
+            <p style="margin:0 0 10px; font-size:13px; line-height:1.45">Yillar davomida kafedraga I.I.Burov, Y.Shtraus, X.Siddiqov, F.Sadriddinova, S.Bobojonov, prof. G.Aripov, E.Qo'shjonov, dots. O.Atamuratov, f.-m.f.d. U.Qutliyev va dots. U.Aminov rahbarlik qilgan. 2026-yil avgust oyidan kafedra mudiri — Hikmat Matyaqubov.</p>
+            <p style="margin:0 0 26px; font-size:13px; line-height:1.45; font-style:italic">Kafedraning asosiy maqsadi — talabalarga chuqur nazariy bilim va amaliy ko'nikmalar berish, ularni zamonaviy ilm-fan va ishlab chiqarish talablariga javob beradigan raqobatbardosh mutaxassislar etib tayyorlash.</p>
+
+            <div style="font-family:var(--font-heading); font-weight:600; font-size:13px; letter-spacing:0.16em; color:var(--color-accent-2-700); margin-bottom:6px">02</div>
+            <h3 style="margin:0 0 9px; font-size:21px; line-height:1.1">Ilmiy maktablar</h3>
+            <div style="font-size:13px; line-height:1.5">Yarimo'tkazgichlar va dielektriklar fizikasi · Fizikaviy ekologiya · Fizika va astronomiya tarixi · Qayta tiklanuvchan energiya manbalaridan Xorazm hududida foydalanish imkoniyatlarini o'rganish</div>
+          </div>
+
+          <div>
+            <div style="font-family:var(--font-heading); font-weight:600; font-size:13px; letter-spacing:0.16em; color:var(--color-accent-2-700); margin-bottom:6px">03</div>
+            <h3 style="margin:0 0 9px; font-size:21px; line-height:1.1">Laboratoriyalar</h3>
+            <p style="margin:0 0 8px; font-size:13px; line-height:1.45">Mexanika · molekulyar fizika · elektr va magnetizm · radioelektronika · atom fizikasi · atom yadrosi va elementar zarralar fizikasi · muqobil energiya manbalari · optika.</p>
+            <p style="margin:0 0 14px; font-size:13px; line-height:1.45">Nazariy va amaliy fizika kompyuter sinfi; ilmiy-tadqiqot laboratoriyasi — zamonaviy o'lchov vositalari, spektral asboblar va nanostruktura tahlili qurilmalari.</p>
+            <div class="ph" style="height:96px; background:repeating-linear-gradient(45deg, var(--color-neutral-200) 0 6px, var(--color-neutral-100) 6px 12px); display:flex; align-items:flex-end; padding:10px; box-sizing:border-box; margin-bottom:28px">
+              <span style="font-family:ui-monospace, monospace; font-size:10.5px; color:var(--color-neutral-700)">laboratoriya surati</span>
+            </div>
+
+            <div style="font-family:var(--font-heading); font-weight:600; font-size:13px; letter-spacing:0.16em; color:var(--color-accent-2-700); margin-bottom:6px">04</div>
+            <h3 style="margin:0 0 9px; font-size:21px; line-height:1.1">Ilmiy to'garaklar</h3>
+            <div style="font-size:13px; line-height:1.45; margin-bottom:12px"><span style="font-family:var(--font-heading); font-weight:600">"Fizik innovator"</span> — ilmiy loyihalar, tajribalar, konferensiya va tanlovlar. <span style="font-family:var(--font-heading); font-weight:600">"Astronomiya"</span> — osmon jismlarini kuzatish, amaliy mashg'ulotlar, ilmiy-ijodiy loyihalar.</div>
+            <figure class="halftone" style="margin:0; height:122px">
+              <img src="assets/photo-astronomiya.jpg" alt="Astronomiya to'garagi" style="width:100%; height:100%; object-fit:cover; display:block">
+            </figure>
+          </div>
+
+          <div>
+            <div style="font-family:var(--font-heading); font-weight:600; font-size:13px; letter-spacing:0.16em; color:var(--color-accent-2-700); margin-bottom:6px">05</div>
+            <h3 style="margin:0 0 9px; font-size:21px; line-height:1.1">Ta'lim dasturlari</h3>
+            <div style="font-size:12px; line-height:1.4; margin-bottom:18px">
+              <div style="font-family:var(--font-heading); font-weight:600">Bakalavriat</div>
+              <div>5140200 (60530900) — Fizika</div>
+              <div>60711000 — Muqobil energiya manbalari (Quyosh energetikasi)</div>
+              <div style="margin-bottom:8px">60712100 — Qayta tiklanuvchi energiya manbalari</div>
+              <div style="font-family:var(--font-heading); font-weight:600">Magistratura</div>
+              <div>70530501 — Fizika (yo'nalishlar bo'yicha)</div>
+              <div>70710413 — Qayta tiklanuvchan energiya manbalari</div>
+              <div>70530504 — Yarimo'tkazgichlar fizikasi</div>
+              <div style="margin-bottom:8px">70530507 — Tibbiyot fizikasi</div>
+              <div style="font-family:var(--font-heading); font-weight:600">Doktorantura (PhD va DSc)</div>
+              <div>01.04.04 · 01.04.10 · 05.05.06</div>
+            </div>
+
+            <div style="font-family:var(--font-heading); font-weight:600; font-size:13px; letter-spacing:0.16em; color:var(--color-accent-2-700); margin-bottom:6px">06</div>
+            <h3 style="margin:0 0 9px; font-size:21px; line-height:1.1">Imkoniyatlar va hamkorlik</h3>
+            <p style="margin:0 0 10px; font-size:13px; line-height:1.5">Respublika va xalqaro stipendiyalar, ilmiy grantlar, yetakchi institutlarda amaliyot, Erasmus+ almashinuv dasturlari, xalqaro jurnallarda maqolalar.</p>
+            <p style="margin:0; font-size:12.5px; line-height:1.45; color:var(--color-neutral-800)">O'zR FA Fizika-texnika, Lazer va ion plazmasi, Yadro fizikasi institutlari · O'zMU · Braunscheig · Norvegiya energiya texnologiya instituti · Santyago de Kampostella · Pensilvaniya · Vena · Kembridj · Libre · Moskva davlat · Strasburg · KTH · VIT · Sichuan · Daniya Texnika · Madras.</p>
+          </div>
+        </div>
+        <div style="height:1px; background:var(--color-text); margin:22px 0 12px"></div>
+        <div style="display:flex; justify-content:space-between; align-items:baseline; font-size:12.5px">
+          <span style="font-family:var(--font-heading); font-weight:600">UrDU 5-bino (smart), Fizika kafedrasi, 112-xona</span>
+          <span>+998 (62) 224-67-00</span>
+          <span>urdu.uz</span>
+          <span style="color:var(--color-accent-700)">www.urdu.uz/physics</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 1c ============ -->
+    <div id="1c" style="display:flex; flex-direction:column; gap:24px">
+      <div style="display:flex; align-items:baseline; gap:12px">
+        <span style="font-family:var(--font-heading); font-weight:600; font-size:15px; background:var(--color-text); color:var(--color-bg); padding:2px 9px">1c</span>
+        <span style="font-family:var(--font-heading); font-weight:600; font-size:17px">Bosma varaq</span>
+        <span style="font-size:13px; font-style:italic; color:var(--color-neutral-700)">registratsiya belgilari, jadval, katta raqamlar</span>
+      </div>
+
+      <!-- 1c / tomon 1 -->
+      <div style="position:relative; width:1123px; height:794px; background:var(--color-bg); box-shadow:var(--shadow-lg); overflow:hidden; padding:56px 60px 44px; box-sizing:border-box; display:flex; flex-direction:column">
+        <div style="position:absolute; top:22px; left:22px; width:22px; height:22px; border:1px solid var(--color-neutral-500); border-radius:50%"></div>
+        <div style="position:absolute; top:22px; right:22px; width:22px; height:22px; border:1px solid var(--color-neutral-500); border-radius:50%"></div>
+        <div style="position:absolute; bottom:22px; left:22px; width:22px; height:22px; border:1px solid var(--color-neutral-500); border-radius:50%"></div>
+        <div style="position:absolute; bottom:22px; right:22px; width:22px; height:22px; border:1px solid var(--color-neutral-500); border-radius:50%"></div>
+
+        <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:34px">
+          <div style="display:flex; align-items:center; gap:16px">
+            <img src="assets/logo.png" alt="Urganch davlat universiteti" style="width:56px; height:auto; display:block">
+            <div style="font-size:11px; letter-spacing:0.13em; text-transform:uppercase; color:var(--color-neutral-700); line-height:1.6">O'zbekiston Respublikasi Oliy ta'lim, fan va innovatsiyalar vazirligi<br><span style="color:var(--color-text)">Abu Rayhon Beruniy nomidagi Urganch davlat universiteti</span><br>Fizika-matematika fakulteti</div>
+          </div>
+          <div style="display:flex; gap:3px">
+            <div style="width:26px; height:26px; background:var(--color-accent)"></div>
+            <div style="width:26px; height:26px; background:var(--color-accent-2)"></div>
+            <div style="width:26px; height:26px; background:var(--color-process-yellow)"></div>
+            <div style="width:26px; height:26px; background:var(--color-text)"></div>
+          </div>
+        </div>
+
+        <h1 style="margin:0 0 8px; font-size:92px; line-height:0.9; letter-spacing:-0.03em">Fizika<br>kafedrasi</h1>
+        <div style="display:flex; align-items:baseline; gap:18px; margin-bottom:30px">
+          <span style="font-size:14px; letter-spacing:0.2em; text-transform:uppercase; color:var(--color-accent-700)">Axborot bukleti</span>
+          <span style="flex:1; height:1px; background:var(--color-divider)"></span>
+          <span style="font-size:14px; letter-spacing:0.2em; text-transform:uppercase; color:var(--color-neutral-700)">Urganch — 2026</span>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1.4fr 1fr; gap:44px; flex:1; min-height:0">
+          <div>
+            <p style="margin:0 0 12px; font-size:13.5px; line-height:1.45">Kafedra <span style="font-family:var(--font-heading); font-weight:600">1935–1936-o'quv yilida</span> Xorazm davlat o'qituvchilar instituti fizika-matematika fakulteti tarkibida faoliyat boshlagan. 1936-yilda Leningraddan taklif qilingan dots. I.I.Burov kafedra va zamonaviy fizika laboratoriyasini tashkil etgan. Bugun kafedra universitetning yetakchi ta'lim va ilmiy-tadqiqot bo'linmalaridan biri.</p>
+            <p style="margin:0 0 20px; font-size:13.5px; line-height:1.45">Kafedra ilg'or pedagogik texnologiyalar, zamonaviy laboratoriya jihozlari va xalqaro ta'lim standartlarini qo'llab, talabalarni raqobatbardosh mutaxassislar etib tayyorlaydi.</p>
+            <figure class="halftone" style="margin:0; height:158px">
+              <img src="assets/photo-kollektiv.jpg" alt="Kafedra jamoasi" style="width:100%; height:100%; object-fit:cover; display:block">
+            </figure>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:18px">
+            <div>
+              <div style="display:flex; align-items:baseline; gap:12px">
+                <span style="font-family:var(--font-heading); font-weight:600; font-size:46px; line-height:0.85; color:var(--color-accent)">3</span>
+                <span style="font-size:13px; letter-spacing:0.1em; text-transform:uppercase; color:var(--color-neutral-800)">ustuvor ilmiy<br>yo'nalish</span>
+              </div>
+              <div style="font-size:13px; line-height:1.5; margin-top:8px">01.04.04 Fizikaviy elektronika · 01.04.10 Yarimo'tkazgichlar fizikasi · 05.05.06 Qayta tiklanadigan energiya turlari asosidagi energiya qurilmalari</div>
+            </div>
+            <div>
+              <div style="display:flex; align-items:baseline; gap:12px">
+                <span style="font-family:var(--font-heading); font-weight:600; font-size:46px; line-height:0.85; color:var(--color-accent-2)">4</span>
+                <span style="font-size:13px; letter-spacing:0.1em; text-transform:uppercase; color:var(--color-neutral-800)">ilmiy maktab va<br>tadqiqot yo'nalishi</span>
+              </div>
+              <div style="font-size:13px; line-height:1.5; margin-top:8px">Yarimo'tkazgichlar va dielektriklar fizikasi · Fizikaviy ekologiya · Fizika va astronomiya tarixi · Qayta tiklanuvchan energiya manbalaridan Xorazm hududida foydalanish</div>
+            </div>
+            <div>
+              <div style="display:flex; align-items:baseline; gap:12px">
+                <span style="font-family:var(--font-heading); font-weight:600; font-size:46px; line-height:0.85; color:var(--color-accent)">2</span>
+                <span style="font-size:13px; letter-spacing:0.1em; text-transform:uppercase; color:var(--color-neutral-800)">ilmiy<br>to'garak</span>
+              </div>
+              <div style="font-size:13px; line-height:1.5; margin-top:8px">"Fizik innovator" · "Astronomiya"</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1c / tomon 2 -->
+      <div style="position:relative; width:1123px; height:794px; background:var(--color-bg); box-shadow:var(--shadow-lg); overflow:hidden; padding:52px 60px 40px; box-sizing:border-box; display:flex; flex-direction:column">
+        <div style="display:grid; grid-template-columns:1.25fr 1fr; gap:48px; flex:1; min-height:0">
+          <div>
+            <h3 style="margin:0 0 12px; font-size:22px">Ta'lim dasturlari</h3>
+            <table class="table" style="width:100%; font-size:11.5px">
+              <thead>
+                <tr><th style="width:34%">Bosqich</th><th style="width:22%">Kod</th><th>Yo'nalish / mutaxassislik</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Bakalavriat</td><td>5140200 (60530900)</td><td>Fizika</td></tr>
+                <tr><td></td><td>60711000</td><td>Muqobil energiya manbalari (Quyosh energetikasi)</td></tr>
+                <tr><td></td><td>60712100</td><td>Qayta tiklanuvchi energiya manbalari</td></tr>
+                <tr><td>Magistratura</td><td>70530501</td><td>Fizika (yo'nalishlar bo'yicha)</td></tr>
+                <tr><td></td><td>70710413</td><td>Qayta tiklanuvchan energiya manbalari</td></tr>
+                <tr><td></td><td>70530504</td><td>Yarimo'tkazgichlar fizikasi</td></tr>
+                <tr><td></td><td>70530507</td><td>Tibbiyot fizikasi</td></tr>
+                <tr><td>Doktorantura</td><td>01.04.04</td><td>Fizikaviy elektronika</td></tr>
+                <tr><td>(PhD va DSc)</td><td>01.04.10</td><td>Yarimo'tkazgichlar fizikasi</td></tr>
+                <tr><td></td><td>05.05.06</td><td>Qayta tiklanadigan energiya turlari asosidagi energiya qurilmalari</td></tr>
+              </tbody>
+            </table>
+            <h3 style="margin:12px 0 7px; font-size:20px">Moddiy-texnik baza</h3>
+            <p style="margin:0 0 7px; font-size:12.5px; line-height:1.42">Umumiy fizika laboratoriyalari: mexanika, molekulyar fizika, elektr va magnetizm, radioelektronika, atom fizikasi, atom yadrosi va elementar zarralar fizikasi, muqobil energiya manbalari, optika bo'limlari.</p>
+            <p style="margin:0; font-size:12.5px; line-height:1.42">Nazariy va amaliy fizika kompyuter sinfi — simulyatsiya va matematik modellashtirish dasturlari. Ilmiy-tadqiqot laboratoriyasi — zamonaviy o'lchov vositalari, spektral asboblar, nanostruktura tahlili qurilmalari.</p>
+          </div>
+
+          <div style="display:flex; flex-direction:column">
+            <h3 style="margin:0 0 10px; font-size:22px">Ilmiy to'garaklar</h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:16px">
+              <div>
+                <figure class="halftone" style="margin:0 0 6px; height:112px">
+                  <img src="assets/photo-astronomiya.jpg" alt="Astronomiya to'garagi" style="width:100%; height:100%; object-fit:cover; display:block">
+                </figure>
+                <div style="font-family:var(--font-heading); font-weight:600; font-size:13.5px">"Astronomiya"</div>
+                <div style="font-size:12.5px; line-height:1.45">Osmon jismlarini kuzatish, astronomik hodisalarni o'rganish, amaliy mashg'ulotlar.</div>
+              </div>
+              <div>
+                <div class="ph" style="height:112px; margin-bottom:6px; background:repeating-linear-gradient(45deg, var(--color-neutral-200) 0 6px, var(--color-neutral-100) 6px 12px); display:flex; align-items:flex-end; padding:8px; box-sizing:border-box">
+                  <span style="font-family:ui-monospace, monospace; font-size:10px; color:var(--color-neutral-700)">to'garak surati</span>
+                </div>
+                <div style="font-family:var(--font-heading); font-weight:600; font-size:13.5px">"Fizik innovator"</div>
+                <div style="font-size:12.5px; line-height:1.45">Ilmiy loyihalar ishlab chiqish, tajribalar, konferensiya va tanlovlarda ishtirok.</div>
+              </div>
+            </div>
+            <h3 style="margin:8px 0 8px; font-size:22px">Talabalar uchun imkoniyatlar</h3>
+            <div style="font-size:13px; line-height:1.5; margin-bottom:18px">Ilmiy loyihalar va tadqiqotlar · grant va stipendiyalar · stajirovka va amaliyot · xalqaro konferensiyalar · Erasmus+ talabalar almashinuvi</div>
+            <h3 style="margin:0 0 8px; font-size:22px">Xalqaro hamkorlik</h3>
+            <div style="font-size:12.5px; line-height:1.55; color:var(--color-neutral-800)">O'zR FA Fizika-texnika, Lazer va ion plazmasi, Yadro fizikasi institutlari · O'zbekiston Milliy universiteti · Germaniya Braunscheig Texnika universiteti · Norvegiya energiya texnologiya institutlari · Ispaniya Santyago de Kampostella · AQSh Pensilvaniya davlat · Avstriya Vena texnologiya · Angliya Kembridj · Belgiya Libre · Rossiya Moskva davlat · Fransiya Strasburg · Shvetsiya Qirollik Texnologiya instituti · Hindiston VIT · Xitoy Sichuan · Daniya Texnika · Hindiston Madras universitetlari</div>
+            <div style="margin-top:auto; padding-top:18px">
+              <div style="height:4px; background:var(--color-text); margin-bottom:12px"></div>
+              <div style="display:flex; gap:20px; align-items:flex-start">
+                <div style="font-size:12.5px; line-height:1.55; flex:1">
+                  <div style="font-family:var(--font-heading); font-weight:600">Bog'lanish uchun</div>
+                  <div>UrDU 5-bino (smart), Fizika kafedrasi, 112-xona</div>
+                  <div>+998 (62) 224-67-00</div>
+                  <div>urdu.uz · <a href="https://www.urdu.uz/physics">www.urdu.uz/physics</a></div>
+                </div>
+                <div class="ph" style="width:74px; height:74px; background:repeating-linear-gradient(45deg, var(--color-neutral-200) 0 5px, var(--color-neutral-100) 5px 10px); display:flex; align-items:center; justify-content:center">
+                  <span style="font-family:ui-monospace, monospace; font-size:9.5px; color:var(--color-neutral-700)">QR</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;photoTreatment&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;halftone&quot;,&quot;toza&quot;],&quot;default&quot;:&quot;halftone&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Suratlar&quot;},&quot;showPlaceholders&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Suratlar&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      treat: this.props.photoTreatment ?? "halftone",
+      showPh: (this.props.showPlaceholders ?? true) ? "yes" : "no"
+    };
+  }
+}
+</script>
+</body>
+</html>

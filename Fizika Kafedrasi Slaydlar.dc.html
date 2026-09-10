@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="styles.css">
+<script src="ds-bundle.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<style>
+  body { margin: 0; }
+  a { color: var(--color-accent-700); text-decoration: none; }
+  a:hover { color: var(--color-accent-600); }
+  .ph { display: flex; align-items: flex-end; padding: 18px; box-sizing: border-box; background: repeating-linear-gradient(45deg, var(--color-neutral-200) 0 10px, var(--color-neutral-100) 10px 20px); }
+  .ph span { font-family: ui-monospace, monospace; font-size: 18px; color: var(--color-neutral-700); background: var(--color-bg); padding: 4px 9px; }
+  .fill { color: var(--color-accent-2-700); font-style: italic; }
+  .qr svg { width: 100%; height: 100%; display: block; }
+</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+
+  <section data-label="Muqova" data-screen-label="01" data-speaker-notes="Kirish: kafedra 1935-yildan buyon faoliyat yuritadi." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text)">
+    <img src="assets/photo-kollektiv.jpg" alt="" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.16">
+    <div style="position:absolute; left:0; top:0; width:46%; height:100%; background:var(--color-accent-100); mix-blend-mode:multiply"></div>
+    <div style="position:absolute; right:0; top:0; width:14%; height:100%; background:var(--color-accent-2-100)"></div>
+    <div style="position:relative; height:100%; box-sizing:border-box; padding:80px 96px; display:flex; flex-direction:column">
+      <div style="display:flex; align-items:center; gap:22px">
+        <img src="assets/logo.png" alt="Urganch davlat universiteti" style="width:86px; height:auto; display:block">
+        <div style="font-size:19px; letter-spacing:0.13em; text-transform:uppercase; color:var(--color-neutral-700); line-height:1.5">Abu Rayhon Beruniy nomidagi<br>Urganch davlat universiteti</div>
+      </div>
+      <div style="margin:auto 0">
+        <div style="font-size:25px; letter-spacing:0.2em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:26px">Fizika-matematika fakulteti</div>
+        <h1 style="margin:0 0 24px; font-size:150px; line-height:0.94; letter-spacing:-0.02em">Fizika<br>kafedrasi</h1>
+        <div style="width:120px; height:8px; background:var(--color-text); margin-bottom:28px"></div>
+        <div style="font-size:31px; font-style:italic; color:var(--color-neutral-800)">Kafedra faoliyati haqida ma'lumot bukleti</div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:baseline; font-size:22px; letter-spacing:0.1em; text-transform:uppercase; color:var(--color-neutral-700)">
+        <span>1935-yildan buyon</span><span>Urganch — 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Prezident so'zi" data-screen-label="02" data-speaker-notes="Fizika fani — barcha texnologiyalar uchun fundamental asos." style="position:relative; background:var(--color-accent-2-100); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:96px 110px">
+    <div style="display:flex; gap:70px; height:100%; align-items:center">
+      <div style="flex:none; width:480px; height:480px; border-radius:var(--radius-md); overflow:hidden">
+        <img src="./c01e32797b1e190145c37f4897fd7c88-mtr1546d-g0mf.jpg" alt="O'zbekiston Respublikasi Prezidenti" style="width:100%; height:100%; display:block; object-fit:cover">
+      </div>
+      <div style="flex:1; min-width:0; display:flex; flex-direction:column; justify-content:center">
+        <div style="width:88px; height:8px; background:var(--color-accent-2); margin-bottom:40px"></div>
+        <blockquote style="margin:0 0 34px; font-size:34px; line-height:1.4; font-style:italic; font-family:var(--font-heading)">
+          <p style="margin:0 0 22px">Agar tarixga nazar tashlaydigan bo'lsak, dunyodagi deyarli barcha kashfiyot va texnologiyalarni yaratishda fizika fani fundamental asos bo'lganini ko'ramiz.</p>
+          <p style="margin:0">Haqiqatan ham, fizika qonuniyatlarini chuqur egallamasdan turib, mashinasozlik, elektrotexnika, IT, suv va energiyani tejaydigan texnologiyalar kabi bugun zamon talab qilayotgan sohalarda natijaga erishib bo'lmaydi</p>
+        </blockquote>
+        <div style="font-size:24px; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-neutral-700); text-align:right">— O‘zbekiston Respublikasi Prezidenti<br>Shavkat Mirziyoyev</div>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Kafedra haqida" data-screen-label="03" data-speaker-notes="1935-yilda tashkil topgan; bugungi tarkib va mudirlar tarixi." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:30px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">01</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 30px; font-size:62px; line-height:1.05">Kafedra haqida</h2>
+    <div style="display:grid; grid-template-columns:1.25fr 1fr; gap:56px">
+      <div style="font-size:23px; line-height:1.45">
+        <p style="margin:0 0 16px">Kafedra <b>1935–1936-o'quv yilida</b> Xorazm davlat o'qituvchilar instituti fizika-matematika fakulteti tarkibida faoliyat boshlagan. 1936-yilda Leningraddan taklif qilingan f.-m.f.n., dots. <b>I.I.Burov</b> fizika-matematika kafedrasini hamda o'z davri uchun zamonaviy talabga javob bera oladigan fizika laboratoriyasini tashkil qilgan.</p>
+        <p style="margin:0 0 16px">Urushdan keyingi yillarda kafedraning moddiy-texnik bazasini mustahkamlashda <b>B.D.Yanishev, F.K.Sadretdinova</b>, akademik <b>M.S.Saidov, K.Ruzimov, S.Bobojonov, R.Umarova, M.Ibadullayev</b> va <b>I.Ko'chqarov</b>ning xizmatlari katta bo'ldi.</p>
+        <p style="margin:0">Bugungi kunda kafedrada <b>27 pedagog xodim</b> faoliyat yuritadi: 1 kafedra mudiri, 4 professor, 9 dotsent, 4 katta o'qituvchi, 2 o'qituvchi, 4 assistent va 3 stajyor o'qituvchi. Kafedra Turkiya va Hindiston oliy ta'lim muassasalari bilan qo'shma loyihalar, grantlar va almashinuv dasturlarini amalga oshiradi.</p>
+      </div>
+      <div>
+        <figure style="margin:0 0 26px; height:300px; border-radius:14px; overflow:hidden">
+          <img src="assets/photo-jamoa-2026-hires.jpg" alt="Fizika kafedrasi jamoasi" style="width:100%; height:100%; object-fit:cover; object-position:center 30%; display:block">
+        </figure>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:14px">Kafedra mudirlari</div>
+        <div style="font-size:20px; line-height:1.55">
+          <div><span style="color:var(--color-neutral-700)">1935–1944</span> I.I.Burov</div>
+          <div><span style="color:var(--color-neutral-700)">1944–1951</span> Y.Shtraus · X.Siddiqov · F.Sadriddinova</div>
+          <div><span style="color:var(--color-neutral-700)">1951–1966</span> Yakovlev · M.Saidov · S.Bobojonov</div>
+          <div><span style="color:var(--color-neutral-700)">1966–1990</span> prof. G.Aripov · E.Qo'shjonov</div>
+          <div><span style="color:var(--color-neutral-700)">1991–2017</span> prof. G.Aripov · dots. O.Atamuratov · dots. U.Aminov</div>
+          <div><span style="color:var(--color-neutral-700)">2017–2026</span> f.-m.f.d. U.Qutliyev</div>
+          <div style="font-family:var(--font-heading); font-weight:600"><span style="color:var(--color-accent-2-700)">2026-y. avgustdan</span> H.Matyaqubov</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="O'qituvchilar I" data-screen-label="04" data-speaker-notes="Rahbariyat, professorlar va dotsentlar." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:64px 80px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:22px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">02</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 6px; font-size:54px; line-height:1.05">Kafedra professor-o'qituvchilari</h2>
+    <div style="font-size:22px; color:var(--color-neutral-600); margin-bottom:34px">Rahbariyat, professorlar va dotsentlar</div>
+    <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:30px 22px">
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780747098.jpg" alt="Qutliyev Uchqun Otoboyevich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Qutliyev Uchqun Otoboyevich</div><div style="font-size:17px; color:var(--color-neutral-600)">Kafedra mudiri</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780721255.jpg" alt="Atamuratov Atabek Egamberdiyevich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Atamuratov Atabek Egamberdiyevich</div><div style="font-size:17px; color:var(--color-neutral-600)">Professor</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780725053.jpg" alt="Razzokov Alijon Shonazarovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Razzokov Alijon Shonazarovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Professor</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="assets/roster-yakubov.png" alt="Yakubov Komiljon Ruzmetovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Yakubov Komiljon Ruzmetovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Professor</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781085153.jpg" alt="Matyoqubov Hikmatjon Shuhratovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Matyoqubov Hikmatjon Shuhratovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Professor</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780720547.jpg" alt="Avezmurotov Ollayor" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Avezmurotov Ollayor</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780909797.jpg" alt="Tangriberganov Ismoil Urazboyevich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Tangriberganov Ismoil Urazboyevich</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780730975.jpg" alt="Asatova Umida Polvanovna" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Asatova Umida Polvanovna</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781169780.jpg" alt="Qurbanov Muzaffar Qadamboyevich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Qurbanov Muzaffar Qadamboyevich</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="assets/roster-bobojonov.png" alt="Bobojonov Komiljon Abdusharipovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Bobojonov Komiljon Abdusharipovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780721912.jpg" alt="Abdikarimov Azamat Egamberganovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Abdikarimov Azamat Egamberganovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780720923.jpg" alt="Saparov Xushnudbek Sharipboyevich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Saparov Xushnudbek Sharipboyevich</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781084998.jpg" alt="Karimov Muxtor Karimberganovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Karimov Muxtor Karimberganovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780982184.jpg" alt="Xalilloyev Mahkam Muxammadsharifovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Xalilloyev Mahkam Muxammadsharifovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781181191.jpg" alt="Jumanazarov Doniyor Rustamovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Jumanazarov Doniyor Rustamovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Dotsent</div></div>
+    </div>
+  </section>
+
+  <section data-label="O'qituvchilar II" data-screen-label="05" data-speaker-notes="Katta o'qituvchilar, assistentlar va stajyorlar." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:64px 80px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:22px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">03</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 6px; font-size:54px; line-height:1.05">Kafedra professor-o'qituvchilari</h2>
+    <div style="font-size:22px; color:var(--color-neutral-600); margin-bottom:34px">O'qituvchilar va yosh mutaxassislar</div>
+    <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:30px 22px">
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780728954.jpg" alt="Ruzimov Kenja Masharipovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Ruzimov Kenja Masharipovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Katta o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780893098.jpg" alt="Raxmanov Alijon Ismoilboyevich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Raxmanov Alijon Ismoilboyevich</div><div style="font-size:17px; color:var(--color-neutral-600)">Katta o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="assets/roster-jabbarova.png" alt="Jabbarova Baxor Olimboyevna" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Jabbarova Baxor Olimboyevna</div><div style="font-size:17px; color:var(--color-neutral-600)">Katta o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780898092.jpg" alt="Jumaboyev Bexzod Quronboy o‘g‘li" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Jumaboyev Bexzod Quronboy o‘g‘li</div><div style="font-size:17px; color:var(--color-neutral-600)">Katta o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781520432.jpg" alt="Qo‘shchonova Durdona Ermatovna" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Qo‘shchonova Durdona Ermatovna</div><div style="font-size:17px; color:var(--color-neutral-600)">O'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781083071.jpg" alt="Jumanazarov G‘ayrat Otaxanovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Jumanazarov G‘ayrat Otaxanovich</div><div style="font-size:17px; color:var(--color-neutral-600)">O'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780729567.jpg" alt="Sadullayev Shuhrat Ravshanovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Sadullayev Shuhrat Ravshanovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Assistent o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781068413.jpg" alt="Masharipov Shahzod Ruzmatovich" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Masharipov Shahzod Ruzmatovich</div><div style="font-size:17px; color:var(--color-neutral-600)">Assistent o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780996520.jpg" alt="Otaboyeva Kamola Uchqun qizi" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Otaboyeva Kamola Uchqun qizi</div><div style="font-size:17px; color:var(--color-neutral-600)">Assistent o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1780912720.jpg" alt="Otaboyev Mehroj Uchqun o‘g‘li" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Otaboyev Mehroj Uchqun o‘g‘li</div><div style="font-size:17px; color:var(--color-neutral-600)">Assistent o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781087752.jpg" alt="Raxmonova Shirin Sultonnazorovna" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Raxmonova Shirin Sultonnazorovna</div><div style="font-size:17px; color:var(--color-neutral-600)">Stajyor o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781083381.jpg" alt="Bekchanova Quvonch Quvondikovna" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Bekchanova Quvonch Quvondikovna</div><div style="font-size:17px; color:var(--color-neutral-600)">Stajyor o'qituvchi</div></div>
+      <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:11px"><div style="width:140px; height:140px; border-radius:50%; overflow:hidden; flex:none; background:var(--color-neutral-200)"><img src="https://urdu.uz/hodimlar/1781671084.jpg" alt="Sotimova Mahbuba Kadamovna" style="width:100%; height:100%; object-fit:cover; display:block"></div><div style="font-size:19px; font-weight:600; line-height:1.25">Sotimova Mahbuba Kadamovna</div><div style="font-size:17px; color:var(--color-neutral-600)">Stajyor o'qituvchi</div></div>
+    </div>
+  </section>
+
+  <section data-label="Ilmiy salohiyat" data-screen-label="06" data-speaker-notes="Ilmiy daraja ulushi, tarkib va Scopus nashrlari dinamikasi." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">04</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 34px; font-size:56px; line-height:1.05">Kafedra ilmiy salohiyati</h2>
+    <div style="display:grid; grid-template-columns:1fr 1fr 1.1fr; gap:54px">
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:20px">Ilmiy salohiyat darajasi</div>
+        <div style="display:flex; flex-direction:column; gap:24px">
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:22px; margin-bottom:8px"><span>Asosiy shtat bo'yicha</span><b>62,1%</b></div>
+            <div style="height:26px; background:var(--color-neutral-200); border-radius:13px; overflow:hidden"><div style="width:62.1%; height:100%; background:var(--color-accent)"></div></div>
+          </div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:22px; margin-bottom:8px"><span>Umumiy shtat bo'yicha</span><b>59,5%</b></div>
+            <div style="height:26px; background:var(--color-neutral-200); border-radius:13px; overflow:hidden"><div style="width:59.5%; height:100%; background:var(--color-accent-2)"></div></div>
+          </div>
+        </div>
+        <div style="font-size:18px; color:var(--color-neutral-600); margin-top:18px; line-height:1.4">Ilmiy daraja/unvonga ega professor-o'qituvchilar ulushi, 2026–2027-o'quv yili</div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin:38px 0 16px">Scopus, 2024–2026</div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px">
+          <div><div style="font-family:var(--font-heading); font-weight:600; font-size:44px; color:var(--color-accent-700); line-height:1">338</div><div style="font-size:18px; color:var(--color-neutral-600)">jami nashr</div></div>
+          <div><div style="font-family:var(--font-heading); font-weight:600; font-size:44px; color:var(--color-accent-700); line-height:1">229</div><div style="font-size:18px; color:var(--color-neutral-600)">Q1 jurnallarda</div></div>
+          <div><div style="font-family:var(--font-heading); font-weight:600; font-size:44px; color:var(--color-accent-700); line-height:1">573+</div><div style="font-size:18px; color:var(--color-neutral-600)">jami iqtibos</div></div>
+          <div><div style="font-family:var(--font-heading); font-weight:600; font-size:44px; color:var(--color-accent-700); line-height:1">36,5</div><div style="font-size:18px; color:var(--color-neutral-600)">shtat birligi</div></div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:20px">Ilmiy daraja tarkibi (29 kishi)</div>
+        <div style="display:flex; align-items:flex-end; gap:26px; height:330px; padding:10px 10px 0; box-sizing:border-box; background-image:repeating-linear-gradient(to top, var(--color-neutral-300) 0, var(--color-neutral-300) 1px, transparent 1px, transparent 25%); border-left:2px solid var(--color-neutral-400); border-bottom:2px solid var(--color-neutral-400)">
+          <div style="display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:10px; flex:1; height:100%"><div style="width:100%; height:30.8%; background:var(--color-accent-700); border-top:9px solid var(--color-accent-500); box-shadow:8px 8px 0 0 var(--color-accent-900); border-radius:3px 3px 0 0"></div><div style="font-size:22px; font-weight:600">4</div></div>
+          <div style="display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:10px; flex:1; height:100%"><div style="width:100%; height:100%; background:var(--color-accent); border-top:9px solid var(--color-accent-300); box-shadow:8px 8px 0 0 var(--color-accent-700); border-radius:3px 3px 0 0"></div><div style="font-size:22px; font-weight:600">13</div></div>
+          <div style="display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:10px; flex:1; height:100%"><div style="width:100%; height:92.3%; background:var(--color-neutral-400); border-top:9px solid var(--color-neutral-200); box-shadow:8px 8px 0 0 var(--color-neutral-600); border-radius:3px 3px 0 0"></div><div style="font-size:22px; font-weight:600">12</div></div>
+        </div>
+        <div style="display:flex; gap:26px; font-size:18px; color:var(--color-neutral-600); margin-top:10px"><div style="flex:1; text-align:center">F.-m.f.d.</div><div style="flex:1; text-align:center">PhD / f.-m.f.n.</div><div style="flex:1; text-align:center">Ilmiy darajasiz</div></div>
+      </div>
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:20px">Nashrlar dinamikasi (2024–2026)</div>
+        <svg viewBox="0 0 464 236" style="width:100%; height:400px; display:block" data-om-raster="">
+          <g opacity="0.1">
+            <polygon points="110,203 164,176 110,149 56,176" fill="var(--color-neutral-900)"></polygon>
+            <polygon points="232,203 286,176 232,149 178,176" fill="var(--color-neutral-900)"></polygon>
+            <polygon points="354,203 408,176 354,149 300,176" fill="var(--color-neutral-900)"></polygon>
+          </g>
+          <polygon points="110,196 150,176 150,114 110,134" fill="var(--color-accent-2-700)"></polygon>
+          <polygon points="110,196 70,176 70,114 110,134" fill="var(--color-accent-2)"></polygon>
+          <polygon points="110,134 150,114 110,94 70,114" fill="var(--color-accent-2-300)"></polygon>
+          <polygon points="232,196 272,176 272,78 232,98" fill="var(--color-accent-700)"></polygon>
+          <polygon points="232,196 192,176 192,78 232,98" fill="var(--color-accent)"></polygon>
+          <polygon points="232,98 272,78 232,58 192,78" fill="var(--color-accent-300)"></polygon>
+          <polygon points="354,196 394,176 394,42 354,62" fill="var(--color-accent-900)"></polygon>
+          <polygon points="354,196 314,176 314,42 354,62" fill="var(--color-accent-700)"></polygon>
+          <polygon points="354,62 394,42 354,22 314,42" fill="var(--color-accent-500)"></polygon>
+          <text x="110" y="82" text-anchor="middle" font-family="var(--font-heading)" font-weight="700" font-size="16" fill="var(--color-text)">30%</text>
+          <text x="232" y="46" text-anchor="middle" font-family="var(--font-heading)" font-weight="700" font-size="16" fill="var(--color-text)">45%</text>
+          <text x="354" y="10" text-anchor="middle" font-family="var(--font-heading)" font-weight="700" font-size="16" fill="var(--color-text)">62%</text>
+          <rect x="72" y="214" width="76" height="18" rx="2" fill="var(--color-accent-2-700)"></rect>
+          <rect x="194" y="214" width="76" height="18" rx="2" fill="var(--color-accent-700)"></rect>
+          <rect x="316" y="214" width="76" height="18" rx="2" fill="var(--color-accent-900)"></rect>
+          <text x="110" y="227" text-anchor="middle" font-family="var(--font-heading)" font-weight="600" font-size="11" fill="#fff">2024</text>
+          <text x="232" y="227" text-anchor="middle" font-family="var(--font-heading)" font-weight="600" font-size="11" fill="#fff">2025</text>
+          <text x="354" y="227" text-anchor="middle" font-family="var(--font-heading)" font-weight="600" font-size="11" fill="#fff">2026</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Yo'nalishlar" data-screen-label="07" data-speaker-notes="Ustuvor ilmiy yo'nalishlar, ilmiy maktablar va ta'lim dasturlari." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">05</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 34px; font-size:54px; line-height:1.05">Ilmiy yo'nalishlar va ta'lim dasturlari</h2>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px">
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:18px">Ustuvor ilmiy yo'nalishlar</div>
+        <div style="display:flex; flex-direction:column; gap:20px; margin-bottom:40px">
+          <div><div style="font-size:20px; color:var(--color-accent-2-700)">01.04.04</div><div style="font-family:var(--font-heading); font-weight:600; font-size:28px">Fizikaviy elektronika</div></div>
+          <div><div style="font-size:20px; color:var(--color-accent-2-700)">01.04.10</div><div style="font-family:var(--font-heading); font-weight:600; font-size:28px">Yarimo'tkazgichlar fizikasi</div></div>
+          <div><div style="font-size:20px; color:var(--color-accent-2-700)">05.05.06</div><div style="font-family:var(--font-heading); font-weight:600; font-size:28px">Qayta tiklanadigan energiya turlari asosidagi energiya qurilmalari</div></div>
+        </div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:16px">Ilmiy maktablar</div>
+        <div style="display:flex; flex-direction:column; gap:14px; font-size:23px; line-height:1.4">
+          <div style="display:flex; gap:16px; align-items:flex-start"><span style="flex:none; width:11px; height:11px; margin-top:11px; background:var(--color-accent-700); transform:rotate(45deg)"></span><span>Nanoelektron asboblar va funksional materiallarni modellashtirish ilmiy maktabi</span></div>
+          <div style="display:flex; gap:16px; align-items:flex-start"><span style="flex:none; width:11px; height:11px; margin-top:11px; background:var(--color-accent-700); transform:rotate(45deg)"></span><span>Yarimo‘tkazgichli quyosh elementlari, funksional materiallar va qayta tiklanuvchi energiya manbalaridan foydalanish</span></div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:18px">Ta'lim dasturlari</div>
+        <div style="font-size:22px; line-height:1.45; margin-bottom:32px">
+          <div style="font-family:var(--font-heading); font-weight:600; font-size:26px">Bakalavriat</div>
+          <div>5140200 (60530900) — Fizika</div>
+          <div>60711000 — Muqobil energiya manbalari (Quyosh energetikasi)</div>
+          <div style="margin-bottom:14px">60712100 — Qayta tiklanuvchi energiya manbalari</div>
+          <div style="font-family:var(--font-heading); font-weight:600; font-size:26px">Magistratura</div>
+          <div>70530501 — Fizika · 70710413 — Qayta tiklanuvchan energiya manbalari</div>
+          <div style="margin-bottom:14px">70530504 — Yarimo'tkazgichlar fizikasi · 70530507 — Tibbiyot fizikasi</div>
+          <div style="font-family:var(--font-heading); font-weight:600; font-size:26px">Doktorantura (PhD va DSc)</div>
+          <div>01.04.04 · 01.04.10 · 05.05.06</div>
+        </div>
+        <figure style="margin:0; height:280px; border-radius:0 110px 110px 110px; overflow:hidden; box-shadow:var(--shadow-md)">
+          <img src="assets/lab-teleskop.png" alt="Fizika laboratoriyasi" style="width:100%; height:100%; object-fit:cover; display:block">
+        </figure>
+        <div style="font-size:18px; color:var(--color-neutral-600); margin-top:12px">Fizika kafedrasi o'quv laboratoriyasi</div>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="To'garaklar" data-screen-label="08" data-speaker-notes="Astronomiya va Fizik innovator to'garaklari." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">06</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 40px; font-size:62px; line-height:1.05">To'garak faoliyati</h2>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:64px">
+      <div>
+        <figure style="margin:0 0 26px; height:380px; border-radius:0 170px 170px 170px; overflow:hidden">
+          <img src="assets/photo-astronomiya.jpg" alt="Astronomiya to'garagi mashg'uloti" style="width:100%; height:100%; object-fit:cover; display:block">
+        </figure>
+        <div style="font-family:var(--font-heading); font-weight:600; font-size:34px; margin-bottom:12px">"Astronomiya"</div>
+        <div style="font-size:24px; line-height:1.5">Osmon jismlarini kuzatish, astronomik hodisalarni o'rganish, teleskop bilan amaliy mashg'ulotlar va ilmiy-ijodiy loyihalar.</div>
+      </div>
+      <div>
+        <div class="ph" style="margin:0 0 26px; height:380px; border-radius:999px"><span>to'garak surati</span></div>
+        <div style="font-family:var(--font-heading); font-weight:600; font-size:34px; margin-bottom:12px">"Fizik innovator"</div>
+        <div style="font-size:24px; line-height:1.5">Ilmiy loyihalar ishlab chiqish, tajribalar o'tkazish, zamonaviy fizik masalalarni o'rganish, konferensiya va tanlovlarda ishtirok etish.</div>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Nanoelektronika guruhi" data-screen-label="09" data-speaker-notes="Prof. Atamuratov rahbarligidagi mikro va nanoelektronika ilmiy guruhi." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:56px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:16px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">07</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <div style="display:flex; justify-content:space-between; align-items:flex-end">
+      <h2 style="margin:0; font-size:46px; line-height:1.05">Mikro va nanoelektronika ilmiy guruhi</h2>
+      <div style="font-size:21px; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-neutral-700)">Rahbar: prof. Atamuratov A.E.</div>
+    </div>
+    <div style="position:relative; height:700px; width:1180px; margin:10px auto 0">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute; inset:0; width:100%; height:100%">
+        <line x1="50" y1="48" x2="30.9" y2="32.4" stroke="var(--color-accent-700)" stroke-width="0.45" opacity="0.4"></line>
+        <line x1="50" y1="48" x2="69.1" y2="32.4" stroke="var(--color-accent-700)" stroke-width="0.45" opacity="0.4"></line>
+        <line x1="50" y1="48" x2="30.9" y2="63.6" stroke="var(--color-accent-700)" stroke-width="0.45" opacity="0.4"></line>
+        <line x1="50" y1="48" x2="69.1" y2="63.6" stroke="var(--color-accent-700)" stroke-width="0.45" opacity="0.4"></line>
+        <line x1="69.1" y1="63.6" x2="81.1" y2="74.9" stroke="var(--color-accent-2-700)" stroke-width="0.35" opacity="0.35"></line>
+        <line x1="30.9" y1="63.6" x2="50" y2="86" stroke="var(--color-accent-2-700)" stroke-width="0.35" opacity="0.35"></line>
+        <line x1="30.9" y1="63.6" x2="18.9" y2="74.9" stroke="var(--color-accent-2-700)" stroke-width="0.35" opacity="0.35"></line>
+        <line x1="30.9" y1="32.4" x2="6" y2="48" stroke="var(--color-accent-2-700)" stroke-width="0.35" opacity="0.35"></line>
+        <line x1="30.9" y1="32.4" x2="18.9" y2="21.1" stroke="var(--color-accent-2-700)" stroke-width="0.35" opacity="0.35"></line>
+        <line x1="69.1" y1="32.4" x2="94" y2="48" stroke="var(--color-accent-2-700)" stroke-width="0.35" opacity="0.35"></line>
+        <line x1="69.1" y1="32.4" x2="81.1" y2="21.1" stroke="var(--color-accent-2-700)" stroke-width="0.35" opacity="0.35"></line>
+        <line x1="69.1" y1="32.4" x2="58" y2="4" stroke="var(--color-accent-2-700)" stroke-width="0.35" opacity="0.35"></line>
+        <line x1="50" y1="48" x2="50" y2="24" stroke="var(--color-accent-700)" stroke-width="0.4" opacity="0.4"></line>
+      </svg>
+
+      <div style="position:absolute; left:50%; top:48%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:9px; z-index:2">
+        <div style="width:200px; height:200px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-md); border:4px solid var(--color-accent); background:var(--color-bg); padding:9px; box-sizing:border-box"><img src="assets/nano-atamuratov.png" alt="Atabek Atamuratov" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:20px; font-weight:600; text-align:center; line-height:1.2">Atabek Atamuratov</div>
+        <div style="font-size:16px; color:var(--color-neutral-600); text-transform:uppercase; letter-spacing:0.06em">professor · rahbar</div>
+      </div>
+
+      <div style="position:absolute; left:45%; top:15%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:9px; z-index:2">
+        <div style="width:156px; height:156px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-md); border:3px solid var(--color-accent-2); background:var(--color-bg); padding:7px; box-sizing:border-box"><img src="assets/nano-matyoqubov.png" alt="Hikmatjon Matyoqubov" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:18px; font-weight:600; text-align:center; line-height:1.2">Hikmatjon<br>Matyoqubov</div>
+        <div style="font-size:15px; color:var(--color-neutral-600)">professor</div>
+      </div>
+      <div style="position:absolute; left:28%; top:28%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:9px; z-index:2">
+        <div style="width:140px; height:140px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:7px; box-sizing:border-box"><img src="assets/nano-abdukarimov.png" alt="Azamat Abdukarimov" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:18px; font-weight:600; text-align:center; line-height:1.2">Azamat<br>Abdukarimov</div>
+        <div style="font-size:15px; color:var(--color-neutral-600)">PhD, dotsent</div>
+      </div>
+      <div style="position:absolute; left:72%; top:28%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:9px; z-index:2">
+        <div style="width:140px; height:140px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:7px; box-sizing:border-box"><img src="assets/nano-khalilloev.png" alt="Makhkam Khalilloev" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:18px; font-weight:600; text-align:center; line-height:1.2">Makhkam<br>Khalilloev</div>
+        <div style="font-size:15px; color:var(--color-neutral-600)">PhD, dotsent</div>
+      </div>
+      <div style="position:absolute; left:28%; top:68%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:9px; z-index:2">
+        <div style="width:140px; height:140px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:7px; box-sizing:border-box"><img src="assets/nano-atamuratova.png" alt="Zuhra Atamuratova" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:18px; font-weight:600; text-align:center; line-height:1.2">Zuhra<br>Atamuratova</div>
+        <div style="font-size:15px; color:var(--color-neutral-600)">PhD, dotsent</div>
+      </div>
+      <div style="position:absolute; left:72%; top:68%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:9px; z-index:2">
+        <div style="width:140px; height:140px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:7px; box-sizing:border-box"><img src="assets/nano-saparov.png" alt="Khushnud Saparov" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:18px; font-weight:600; text-align:center; line-height:1.2">Khushnud<br>Saparov</div>
+        <div style="font-size:15px; color:var(--color-neutral-600)">PhD, dotsent</div>
+      </div>
+
+      <div style="position:absolute; left:94%; top:48%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2">
+        <div style="width:108px; height:108px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:6px; box-sizing:border-box"><img src="assets/nano-rajapov.png" alt="Dilshod Rajapov" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:16px; font-weight:600; text-align:center; line-height:1.15">Dilshod<br>Rajapov</div>
+      </div>
+      <div style="position:absolute; left:86%; top:80%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2">
+        <div style="width:108px; height:108px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:6px; box-sizing:border-box"><img src="assets/nano-khasanov-a.png" alt="Asrorbek Khasanov" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:16px; font-weight:600; text-align:center; line-height:1.15">Asrorbek<br>Khasanov</div>
+      </div>
+      <div style="position:absolute; left:50%; top:86%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2">
+        <div style="width:108px; height:108px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:6px; box-sizing:border-box"><img src="assets/nano-ismoilov.png" alt="Doniyor Ismoilov" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:16px; font-weight:600; text-align:center; line-height:1.15">Doniyor<br>Ismoilov</div>
+      </div>
+      <div style="position:absolute; left:13%; top:80%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2">
+        <div style="width:108px; height:108px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:6px; box-sizing:border-box"><img src="assets/nano-aminbayev.png" alt="Jahongir Aminbayev" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:16px; font-weight:600; text-align:center; line-height:1.15">Jahongir<br>Aminbayev</div>
+      </div>
+      <div style="position:absolute; left:6%; top:48%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2">
+        <div style="width:108px; height:108px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:6px; box-sizing:border-box"><img src="assets/nano-jumaboyev.png" alt="Bekhzod Jumaboyev" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:16px; font-weight:600; text-align:center; line-height:1.15">Bekhzod<br>Jumaboyev</div>
+      </div>
+      <div style="position:absolute; left:13%; top:15%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2">
+        <div style="width:108px; height:108px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:6px; box-sizing:border-box"><img src="assets/nano-khaitbayev.png" alt="Eldor Khaitbayev" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:16px; font-weight:600; text-align:center; line-height:1.15">Eldor<br>Khaitbayev</div>
+      </div>
+      <div style="position:absolute; left:58%; top:4%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2">
+        <div style="width:108px; height:108px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:6px; box-sizing:border-box"><img src="assets/nano-jabbarova.png" alt="Bahor Jabbarova" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:16px; font-weight:600; text-align:center; line-height:1.15">Bahor<br>Jabbarova</div>
+      </div>
+      <div style="position:absolute; left:86%; top:15%; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2">
+        <div style="width:108px; height:108px; border-radius:50%; overflow:hidden; box-shadow:var(--shadow-sm); background:var(--color-bg); padding:6px; box-sizing:border-box"><img src="assets/nano-khasanov-j.png" alt="Jamshid Khasanov" style="width:100%; height:100%; object-fit:cover; display:block; border-radius:50%"></div>
+        <div style="font-size:16px; font-weight:600; text-align:center; line-height:1.15">Jamshid<br>Khasanov</div>
+      </div>
+    </div>
+    <div style="position:absolute; left:88px; bottom:44px; font-size:20px; color:var(--color-neutral-700)">
+      <b style="color:var(--color-accent-700)">Tadqiqot yo'nalishlari:</b> FinFET · GAAFET · 2D MOSFET · Memristor · Quyosh elementlari
+    </div>
+  </section>
+
+  <section data-label="Yakubov markazi" data-screen-label="10" data-speaker-notes="PQ-5032 asosida tashkil etilgan ilmiy-o'quv markazi." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">08</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 10px; font-size:42px; line-height:1.15">"Yarimo'tkazgichli quyosh elementlari, funksional materiallar va qayta tiklanuvchi energiya manbalaridan foydalanish" ilmiy-o'quv markazi</h2>
+    <div style="font-size:21px; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-neutral-700); margin-bottom:34px">Rahbar: dots. Komiljon Yakubov</div>
+    <div style="display:grid; grid-template-columns:1.15fr 1fr; gap:56px; font-size:22px; line-height:1.5">
+      <div>
+        <p style="margin:0 0 18px">Markaz O'zbekiston Respublikasi Prezidentining 2021-yil 19-martdagi PQ-5032-son qarori asosida tashkil etilgan. Yarimo'tkazgich materiallar, quyosh elementlari, yupqa plyonkalar, geterostrukturalar, tandem quyosh elementlari hamda energiya saqlash qurilmalari bo'yicha tadqiqotlar olib boriladi.</p>
+        <p style="margin:0 0 18px">Asosiy yo'nalish — perovskit, CdTe va boshqa yarimo'tkazgichlar asosidagi quyosh elementlarini tadqiq etish va samaradorligini oshirish. Nazariy tadqiqotlarda VASP, MedeA-VASP, Gaussian, COMSOL Multiphysics va SCAPS-1D dasturlari qo'llaniladi.</p>
+        <p style="margin:0">Eksperimental ishlar COXEM 200 PLUS elektron mikroskopi, Osilla Spin Coater, Raman spektrometri, Solar Simulator va PECVD uskunalari bilan jihozlangan laboratoriya bazasida amalga oshiriladi.</p>
+      </div>
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:12px">Jamoa</div>
+        <div style="margin-bottom:26px">PhD Rustam Bazarbayev · PhD Davron Qurbanov · doktorantlar Raximboyev Raxmatjon, Qurbanov Ollashukur, Aminov Doniyor, Nazarova Nasiba · tadqiqotchi Boltayev Jo'shqin</div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:12px">Patentlar</div>
+        <div style="margin-bottom:26px">FAP02337 · SAP 2754 · FAP2529</div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:12px">Xalqaro hamkorlar</div>
+        <div>G'arbiy Norvegiya amaliy fanlar universiteti · Sichuan universiteti (Xitoy) · Salento universiteti (Italiya) · Ege universiteti Quyosh energiyasi instituti va BESTMER markazi (Turkiya) · Qattiq jismlar fizikasi instituti (Latviya) · "Voltalia" (Fransiya)</div>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Loyihalar va safarlar" data-screen-label="11" data-speaker-notes="4 ilmiy loyiha va xorijiy stajirovkalar." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">09</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 8px; font-size:50px; line-height:1.1">Ilmiy loyihalar va xalqaro safarlar</h2>
+    <div style="font-size:21px; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-neutral-700); margin-bottom:30px">K.Yakubov ilmiy maktabi</div>
+    <div style="display:grid; grid-template-columns:1fr 1.15fr; gap:48px">
+      <div style="display:flex; flex-direction:column; gap:20px">
+        <figure style="margin:0; height:250px; border-radius:16px; overflow:hidden"><img src="assets/yakubov-mikroskop.png" alt="COXEM elektron mikroskopida tadqiqot" style="width:100%; height:100%; object-fit:cover; display:block"></figure>
+        <figure style="margin:0; height:250px; border-radius:16px; overflow:hidden"><img src="assets/yakubov-amaliyot.png" alt="Voltalia Sarimoy quyosh stansiyasida amaliyot" style="width:100%; height:100%; object-fit:cover; display:block"></figure>
+      </div>
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:14px">4 ilmiy loyiha</div>
+        <div style="font-size:21px; line-height:1.45; margin-bottom:28px">
+          <div style="margin-bottom:12px"><b>UZB-Ind-2021-88</b> (O'zbekiston–Hindiston) — quyosh elementlarida foydalaniladigan nanotuzilmali gidrofobik va supergidrofobik materiallarni o'rganish.</div>
+          <div style="margin-bottom:12px"><b>Drayver loyiha</b> — quyosh batareyalari uchun samarali kompozision shaffoflashtiruvchi qoplamalar yaratish.</div>
+          <div style="margin-bottom:12px"><b>Drayver loyiha</b> — quyosh panellariga tashqi omillar ta'sirini o'rganish uchun kompyuter boshqaruvli uskuna ishlab chiqarish.</div>
+          <div><b>AL-9825036033</b> (O'zbekiston–Turkiya) — gibrid perovskit asosidagi fotokondensatorlarni olish va energiya samaradorligini optimallashtirish.</div>
+        </div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:14px">Xorijiy safarlar va stajirovkalar</div>
+        <div style="font-size:21px; line-height:1.45">Turkiya (Ege universiteti, BESTMER markazi) — gibrid perovskit quyosh elementlari va biogaz texnologiyalari · Xitoy (Sichuan universiteti, 2024) — yangi avlod quyosh elementlari stajirovkasi · Norvegiya — prof. Dhayalan Velauthapillai bilan hamkorlik. Voltalia va KPMG bilan hamkorlikda o'quv dasturi qayta ishlab chiqildi.</div>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Amaliyot" data-screen-label="12" data-speaker-notes="Shablon: amaliyot ma'lumotlari kelganda to'ldiriladi." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">10</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 10px; font-size:58px; line-height:1.05">Amaliyot dasturlari va lavhalar</h2>
+    <div class="fill" style="font-size:21px; margin-bottom:32px">shablon — korxona/muddat/kurs ma'lumotlari kelganda to'ldiriladi</div>
+    <div style="display:grid; grid-template-columns:1.3fr 1fr; gap:20px; height:520px">
+      <div class="ph" style="clip-path:polygon(0 0,96% 4%,100% 100%,4% 96%)"><span>amaliyot surati 1</span></div>
+      <div style="display:flex; flex-direction:column; gap:20px">
+        <div class="ph" style="flex:1; border-radius:999px"><span>amaliyot surati 2</span></div>
+        <div class="ph" style="flex:1; clip-path:polygon(6% 0,100% 0,94% 100%,0 100%)"><span>amaliyot surati 3</span></div>
+      </div>
+    </div>
+    <div class="fill" style="font-size:22px; margin-top:26px">[amaliyot o'tkaziladigan korxona/institut nomi, muddati va yo'nalishi shu yerga yoziladi]</div>
+  </section>
+
+  <section data-label="Hamkor universitetlar" data-screen-label="13" data-speaker-notes="Milliy va xalqaro hamkor universitetlar." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">11</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 40px; font-size:56px; line-height:1.05">Hamkor universitetlar</h2>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:56px">
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:16px">Milliy ilmiy hamkor universitetlar</div>
+        <div style="font-size:24px; line-height:1.6">Toshkent axborot texnologiyalari universiteti · Mirzo Ulug'bek nomidagi O'zbekiston Milliy universiteti · Urganch davlat pedagogika instituti · Islom Karimov nomidagi Toshkent davlat texnika universiteti · Zahiriddin Muhammad Bobur nomidagi Andijon davlat universiteti · Berdaq nomidagi Qoraqalpoq davlat universiteti</div>
+      </div>
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:16px">Xalqaro hamkor universitet va institutlar</div>
+        <div style="font-size:24px; line-height:1.6">Ilmenau texnologiya universiteti (Germaniya) · Klagenfurt universiteti (Avstriya) · Vellore texnologiya instituti — VIT (Hindiston) · Braunschweig texnika universiteti · Santiago de Compostela universiteti (Ispaniya) · O'zR FA institutlari · Kembridj, Libre, Strasburg universitetlari · KTH (Shvetsiya) · Sichuan universiteti (Xitoy) · Daniya Texnika universiteti · Madras universiteti (Hindiston)</div>
+      </div>
+    </div>
+    <div class="ph" style="height:250px; margin-top:44px; clip-path:polygon(15% 0,100% 0,85% 100%,0 100%)"><span>hamkorlik surati</span></div>
+  </section>
+
+  <section data-label="Hamkorlik yangiliklari" data-screen-label="14" data-speaker-notes="Norvegiya, Latviya va Turkiya safarlari, grant loyihalari." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">12</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 36px; font-size:52px; line-height:1.1">Xalqaro hamkorlik yangiliklari</h2>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:56px; font-size:21px; line-height:1.45">
+      <div>
+        <div style="font-family:var(--font-heading); font-weight:600; font-size:26px; margin-bottom:8px">Norvegiya va Latviya safari</div>
+        <p style="margin:0 0 26px">G'arbiy Norvegiya amaliy fanlar instituti professori Dhayalan Velauthapillai, Norvegiya energiya texnologiyalari instituti xodimi S.Karajanov va Latviyaning Qattiq jismlar fizikasi instituti direktori Andris Anspoks taklifiga binoan dots. K.Yakubov va doktorantlar D.Qurbonov, R.Bazarbayev 20–28-may kunlari xizmat safarida bo'lishdi. Memorandum imzolash va qo'shma grant loyihalari bo'yicha kelishib olindi.</p>
+        <div style="font-family:var(--font-heading); font-weight:600; font-size:26px; margin-bottom:8px">Ege universiteti — BESTMER markazi</div>
+        <p style="margin:0">Biomassa energiyasi tizimlari markazida doktorantlar PhD Şefik Arici bilan biogaz reaktorlari bo'yicha eksperimental ishlar olib bordi; UrDU doktorantlari yaratgan biogaz reaktori xorijiy mutaxassislarga taqdim etildi.</p>
+      </div>
+      <div>
+        <div style="font-family:var(--font-heading); font-weight:600; font-size:26px; margin-bottom:8px">Turkiya — ilmiy stajirovka</div>
+        <p style="margin:0 0 26px">Dots. K.Yakubov, doktorantlar D.Qurbanov, R.Bazarbayev va PhD M.Karimov Ege universitetining Quyosh energiyasidan foydalanish institutida stajirovkada bo'ldi. Institut direktori prof. C.Zafer bilan biogaz olish bo'yicha natijalar muhokama qilinib, qo'shma xalqaro loyihalar tayyorlashga kelishildi.</p>
+        <div style="font-family:var(--font-heading); font-weight:600; font-size:26px; margin-bottom:8px">Grant loyihasi Ege universitetida</div>
+        <p style="margin:0">"Quyosh panellariga tashqi omillarning ta'sirini kompleks o'rganish uchun kompyuterda boshqariladigan uskuna ishlab chiqarish" loyihasi doirasida 20–28-avgust kunlari stajirovka o'tildi. Maqsad — perovskit quyosh elementlarini olish, testlash qurilmasi yaratish va VASP dasturi yordamida optik-elektr xususiyatlarini bashoratlash.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Statistika" data-screen-label="15" data-speaker-notes="Scopus statistikasi: mualliflar va jurnallar." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">13</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 6px; font-size:52px; line-height:1.1">So'nggi 3 yillik statistika</h2>
+    <div style="font-size:21px; letter-spacing:0.1em; text-transform:uppercase; color:var(--color-neutral-700); margin-bottom:32px">Scopus ma'lumotlar bazasi · 2024–2026</div>
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-bottom:40px">
+      <div><div style="font-family:var(--font-heading); font-weight:600; font-size:76px; line-height:1; color:var(--color-accent-700)">338</div><div style="font-size:19px; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-neutral-700)">jami Scopus nashri</div></div>
+      <div><div style="font-family:var(--font-heading); font-weight:600; font-size:76px; line-height:1; color:var(--color-accent-700)">229</div><div style="font-size:19px; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-neutral-700)">Q1 jurnallarda (67,8%)</div></div>
+      <div><div style="font-family:var(--font-heading); font-weight:600; font-size:76px; line-height:1; color:var(--color-accent-700)">573+</div><div style="font-size:19px; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-neutral-700)">jami iqtibos</div></div>
+      <div><div style="font-family:var(--font-heading); font-weight:600; font-size:76px; line-height:1; color:var(--color-accent-700)">3</div><div style="font-size:19px; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-neutral-700)">yil (2024–2026)</div></div>
+    </div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:48px">
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:14px">Eng faol mualliflar</div>
+        <table class="table" style="width:100%; font-size:22px">
+          <thead><tr><th>Muallif</th><th style="text-align:right">Nashr</th></tr></thead>
+          <tbody>
+            <tr><td>Atamuratov F.Sh.</td><td style="text-align:right">95</td></tr>
+            <tr><td>Jumanazarov D.R.</td><td style="text-align:right">68</td></tr>
+            <tr><td>Karimov M.K.</td><td style="text-align:right">40</td></tr>
+            <tr><td>Atamuratova Z.A.</td><td style="text-align:right">36</td></tr>
+            <tr><td>Siddikov R.B.</td><td style="text-align:right">16</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:14px">Eng ko'p nashr etilgan jurnallar</div>
+        <table class="table" style="width:100%; font-size:22px">
+          <thead><tr><th>Jurnal</th><th style="text-align:right">Nashr</th></tr></thead>
+          <tbody>
+            <tr><td>Physics of the Dark Universe</td><td style="text-align:right">30</td></tr>
+            <tr><td>J. of Water Process Engineering</td><td style="text-align:right">20</td></tr>
+            <tr><td>J. of Organometallic Chemistry</td><td style="text-align:right">15</td></tr>
+            <tr><td>European Physical Journal C</td><td style="text-align:right">14</td></tr>
+            <tr><td>Separation and Purification Tech.</td><td style="text-align:right">14</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section data-label="Grantlar" data-screen-label="16" data-speaker-notes="Grant loyihalari va patentlar." style="position:relative; background:var(--color-bg); overflow:hidden; font-family:var(--font-body); color:var(--color-text); box-sizing:border-box; padding:72px 88px">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:26px">
+      <div style="font-family:var(--font-heading); font-weight:600; font-size:24px; letter-spacing:0.16em; color:var(--color-accent-700)">14</div>
+      <div style="font-size:19px; letter-spacing:0.12em; text-transform:uppercase; color:var(--color-neutral-600)">Fizika kafedrasi axborot kitobchasi</div>
+    </div>
+    <h2 style="margin:0 0 40px; font-size:56px; line-height:1.05">Grantlar va xalqaro loyihalar</h2>
+    <div style="display:flex; flex-direction:column; gap:28px; margin-bottom:44px">
+      <div style="display:grid; grid-template-columns:12px 1fr; gap:28px"><div style="background:var(--color-accent)"></div><div><div style="font-size:30px; font-family:var(--font-heading); font-weight:600">UZB-Ind-2021-88</div><div style="font-size:21px; color:var(--color-neutral-700)">O'zbekiston–Hindiston xalqaro hamkorlik loyihasi</div><div style="font-size:23px; margin-top:8px">Quyosh batareyalari uchun kompozitsion shaffoflashtiruvchi qoplamalar yaratish va quyosh panellariga tashqi omillar ta'sirini o'rganish (PQ-307-son qaror doirasida).</div></div></div>
+      <div style="display:grid; grid-template-columns:12px 1fr; gap:28px"><div style="background:var(--color-accent-2)"></div><div><div style="font-size:30px; font-family:var(--font-heading); font-weight:600">AL-9825036033</div><div style="font-size:21px; color:var(--color-neutral-700)">O'zbekiston–Turkiya xalqaro hamkorlik loyihasi</div><div style="font-size:23px; margin-top:8px">Gibrid perovskit asosidagi fotokondensatorlarni olish va ularning energiya samaradorligini optimallashtirish.</div></div></div>
+      <div style="display:grid; grid-template-columns:12px 1fr; gap:28px"><div style="background:var(--color-accent)"></div><div><div style="font-size:30px; font-family:var(--font-heading); font-weight:600">Kompyuter boshqaruvli uskuna loyihasi</div><div style="font-size:21px; color:var(--color-neutral-700)">Ege universitetida (Turkiya) amalga oshirilmoqda · rahbar: dots. K.Yakubov</div><div style="font-size:23px; margin-top:8px">Quyosh panellariga tashqi omillarning ta'sirini kompleks o'rganish uchun kompyuterda boshqariladigan uskuna ishlab chiqarish; ijrochilar D.Qurbonov, R.Bazarbayev, M.Karimov.</div></div></div>
+    </div>
+    <div style="font-size:19px; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-accent-700); margin-bottom:14px">Patentlar</div>
+    <div style="font-size:23px; line-height:1.5">Quyosh panellarining elektrofizik va fotoelektrik parametrlarini kompleks o'lchash qurilmasi (FAP02337) · quyosh panellariga tashqi omillarning ta'sirini o'rganish uchun kompyuter boshqaruvli qurilma (SAP 2754) · alyuminiy oksidi kukunini olish usuli (FAP2529)</div>
+  </section>
+
+  <section data-label="Bog'lanish" data-screen-label="17" data-speaker-notes="Manzil, telefon va rasmiy sahifa QR kodi." style="position:relative; background:var(--color-accent-900); color:var(--color-bg); overflow:hidden; font-family:var(--font-body); box-sizing:border-box; padding:88px 96px">
+    <img src="assets/photo-kollektiv.jpg" alt="" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.24">
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, var(--color-accent-900) 0%, color-mix(in srgb, var(--color-accent-900) 45%, transparent) 40%, var(--color-accent-900) 100%)"></div>
+    <div style="position:relative; display:flex; flex-direction:column; height:100%">
+      <div style="display:flex; align-items:center; gap:22px; margin-bottom:auto">
+        <img src="assets/logo.png" alt="Urganch davlat universiteti" style="width:88px; height:auto; display:block; background:var(--color-bg); padding:10px; border-radius:var(--radius-md)">
+        <div style="font-size:19px; letter-spacing:0.13em; text-transform:uppercase; opacity:0.85; line-height:1.5">Abu Rayhon Beruniy nomidagi<br>Urganch davlat universiteti</div>
+      </div>
+      <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:60px">
+        <div>
+          <div style="font-family:var(--font-heading); font-weight:600; font-size:60px; margin-bottom:32px">Bog'lanish uchun</div>
+          <div style="font-size:26px; line-height:1.7">
+            <div style="margin-bottom:18px"><span style="opacity:0.75">Manzil</span><br>UrDU 5-bino (smart), Fizika kafedrasi, 112-xona</div>
+            <div style="margin-bottom:18px"><span style="opacity:0.75">Telefon</span><br>+998 (62) 224-67-00</div>
+            <div><span style="opacity:0.75">Veb sahifa</span><br>urdu.uz/uz/site/departmentview?id=38</div>
+          </div>
+        </div>
+        <div style="display:flex; align-items:center; gap:24px">
+          <div class="qr" id="qr-deck" style="width:190px; height:190px; background:var(--color-bg); padding:12px; box-sizing:border-box; flex:none"></div>
+          <div style="font-size:21px; line-height:1.4; opacity:0.9; max-width:230px">QR kodni skanerlang — kafedraning rasmiy sahifasi</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() { this.drawQR(); }
+  drawQR() {
+    const url = "https://www.urdu.uz/uz/site/departmentview?id=38";
+    const render = () => {
+      if (typeof qrcode !== "function") return setTimeout(render, 400);
+      const el = document.getElementById("qr-deck");
+      if (!el) return setTimeout(render, 400);
+      if (el.dataset.done) return;
+      const qr = qrcode(0, "M");
+      qr.addData(url);
+      qr.make();
+      el.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+      el.dataset.done = "1";
+    };
+    setTimeout(render, 500);
+  }
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
